@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reporte de Ventas</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 40px;
+        background-color: #eef2f6;
+        color: #2c3e50;
+    }
+    h2 {
+        color: #1a5276;
+        text-align: center;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+        width: 60%;
+        margin: 0 auto 30px auto;
+    }
+    h3 {
+        color: #21618c;
+        margin-top: 40px;
+        margin-bottom: 10px;
+    }
+    .tabla-datos, .tabla-estadisticas {
+        border-collapse: separate;
+        border-spacing: 0;
+        width: 80%;
+        margin: 0 auto 30px auto;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        overflow: hidden;
+    }
+    .tabla-datos th, .tabla-estadisticas th {
+        background-color: #3498db;
+        color: white;
+        padding: 10px;
+        text-align: center;
+        font-weight: 600;
+    }
+    .tabla-datos td, .tabla-estadisticas td {
+        border-bottom: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+        font-size: 14px;
+    }
+    .tabla-datos tr:nth-child(even), .tabla-estadisticas tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+    .tabla-datos tr:hover, .tabla-estadisticas tr:hover {
+        background-color: #eaf2f8;
+        transition: 0.2s;
+    }
+    img {
+        display: block;
+        margin: 20px auto;
+        border: 2px solid #ccc;
+        border-radius: 10px;
+        width: 650px;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+</style>
+</head>
+<body>
+    <h2> Reporte de Ventas</h2>
+
+    <h3>Tabla de Datos:</h3>
+    <table border="1" class="dataframe tabla-datos">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Producto</th>
+      <th>Ventas</th>
+      <th>Precio</th>
+      <th>Total ($)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Televisor</td>
+      <td>300</td>
+      <td>750</td>
+      <td>225000</td>
+    </tr>
+    <tr>
+      <td>Celular</td>
+      <td>200</td>
+      <td>650</td>
+      <td>130000</td>
+    </tr>
+    <tr>
+      <td>Laptop</td>
+      <td>250</td>
+      <td>900</td>
+      <td>225000</td>
+    </tr>
+    <tr>
+      <td>Tablet</td>
+      <td>300</td>
+      <td>400</td>
+      <td>120000</td>
+    </tr>
+    <tr>
+      <td>Audífonos</td>
+      <td>100</td>
+      <td>120</td>
+      <td>12000</td>
+    </tr>
+  </tbody>
+</table>
+
+    <h3>Estadísticas Descriptivas:</h3>
+    <table border="1" class="dataframe tabla-estadisticas">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Ventas</th>
+      <th>Precio</th>
+      <th>Total ($)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>count</th>
+      <td>5.000000</td>
+      <td>5.000000</td>
+      <td>5.000000</td>
+    </tr>
+    <tr>
+      <th>mean</th>
+      <td>230.000000</td>
+      <td>564.000000</td>
+      <td>142400.000000</td>
+    </tr>
+    <tr>
+      <th>std</th>
+      <td>83.666003</td>
+      <td>307.782391</td>
+      <td>88466.377794</td>
+    </tr>
+    <tr>
+      <th>min</th>
+      <td>100.000000</td>
+      <td>120.000000</td>
+      <td>12000.000000</td>
+    </tr>
+    <tr>
+      <th>25%</th>
+      <td>200.000000</td>
+      <td>400.000000</td>
+      <td>120000.000000</td>
+    </tr>
+    <tr>
+      <th>50%</th>
+      <td>250.000000</td>
+      <td>650.000000</td>
+      <td>130000.000000</td>
+    </tr>
+    <tr>
+      <th>75%</th>
+      <td>300.000000</td>
+      <td>750.000000</td>
+      <td>225000.000000</td>
+    </tr>
+    <tr>
+      <th>max</th>
+      <td>300.000000</td>
+      <td>900.000000</td>
+      <td>225000.000000</td>
+    </tr>
+  </tbody>
+</table>
+
+    <h3>Gráfica de Ventas:</h3>
+    <img src="grafica_ventas.png" alt="Gráfica de Ventas">
+</body>
+</html>
